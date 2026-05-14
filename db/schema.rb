@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2026_05_13_155336) do
+ActiveRecord::Schema[8.0].define(version: 2026_05_14_032125) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -153,4 +153,5 @@ ActiveRecord::Schema[8.0].define(version: 2026_05_13_155336) do
   add_foreign_key "likes", "users"
   add_foreign_key "posts", "groups"
   add_foreign_key "tasks", "groups"
+  add_foreign_key "users", "groups", column: "default_group_id", on_delete: :nullify
 end
