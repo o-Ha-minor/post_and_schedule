@@ -24,7 +24,7 @@ AI感情分析に応じてコメントやキャラクター画像が変化する
 - チームでの予定・話題・タスクを統合管理できるWebアプリを構築
 - RailsとVueを分離構成で連携し、SPAとしてUX向上を実現
 - ChatGPT APIによるAI感情分析と、Rails側での統合を経験
-- AWS EC2で本番環境を構築し、インフラ理解を深める
+- AWS EC2で本番環境を構築し、運用を含めたインフラ理解を深める
 
 ---
 
@@ -37,7 +37,7 @@ AI感情分析に応じてコメントやキャラクター画像が変化する
 | バックエンド | Ruby 3.3.6 / Rails API / セッションベース認証 |
 | データベース | PostgreSQL |
 | AI連携 | ChatGPT API |
-| インフラ | AWS EC2 (Ubuntu, Nginx, Puma) |
+| インフラ | AWS EC2 (Ubuntu, Nginx, Puma) / AWS Lambda / Amazon EventBridge Scheduler |
 | セキュリティ | Brakeman / CSRF対策 / 認可チェック|
 | その他 | ActiveStorage（画像管理） |
 
@@ -78,7 +78,8 @@ rails s
 - AWS EC2 (Ubuntu 22.04)
 - Nginx + Puma 構成
 - SSL対応準備中
-- `RAILS_ENV=production` で assets:precompile 済み  
+- `RAILS_ENV=production` で assets:precompile 済み
+- AWS Lambda（Python） + Amazon EventBridge Scheduler により、EC2 の起動・停止を自動化（毎日 **08:00〜22:00〔日本時間〕** のみ稼働）
 
  **本番URL**: [http://54.65.172.159/](http://54.65.172.159/)
 
@@ -124,16 +125,17 @@ rails s
 | 経歴 | 公務員事務職 → ITエンジニア転職を目指して開発中 |
 | 保有資格 | 基本情報技術者 / 応用情報技術者 / AWSクラウドプラクティショナー / Python3基礎認定 |
 | 学習中 | Rails / Python / AWS SAA / HTML / Photoshop |
-| 趣味 | 音楽 / 写真 / 自転車 / アニメ |
+| 趣味 | ギター / 写真 / 自転車 / アニメ |
 | SNS | [GitHub](https://github.com/o-Ha-minor) |
 
 ---
 
 ## 学んだこと
 - **Rails×Vue構成によるSPA設計とAPI連携**
-- **Railsセッション認証とCSRF対策を前提にしたSPA連携の実装**    
-- **AWS本番環境構築・デプロイ**  
-- **AI感情分析APIとWebアプリの統合**  
+- **Railsセッション認証とCSRF対策を前提にしたSPA連携の実装**
+- **AWS本番環境構築・デプロイ（EC2 / Nginx / Puma）**
+- **AWS Lambda（Python）と Amazon EventBridge Scheduler を用いた運用自動化とコスト意識**
+- **AI感情分析APIとWebアプリの統合**
 
 ---
 
@@ -144,6 +146,9 @@ rails s
 自分がAIに励まされた経験からコメント機能を追加しました。  
 AIがユーザーの気持ちにプラスの影響を与えられるような機能を目指しています。  
 
+また、インフラ面では AWS Lambda（Python）と Amazon EventBridge Scheduler を活用し、
+EC2 の運用自動化にも取り組みました。  
+アプリ開発だけでなく、運用やコスト面も意識して改善しています。  
+
 これからもバックエンドやAI・クラウド技術を学びながら、  
 “気持ちに寄り添うアプリ”を作り続けていきたいです。
-
