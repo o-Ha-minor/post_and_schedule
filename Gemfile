@@ -86,3 +86,7 @@ group :development, :test do
 end
 
 gem "vite_rails", "~> 3.0"
+
+group :development, :test do
+  gem "rspec-rails"
+end
