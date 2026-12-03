@@ -80,7 +80,9 @@ rails s
 - SSL対応準備中
 - `RAILS_ENV=production` で assets:precompile 済み
 - AWS Lambda（Python） + Amazon EventBridge Scheduler により、EC2 の起動・停止を自動化（毎日 **08:00〜22:00〔日本時間〕** のみ稼働）
-***節約のため現在停止中です***
+
+***節約のため現在停止中です***   
+
  **本番URL**: [http://54.65.172.159/](http://54.65.172.159/)
 
 ---
