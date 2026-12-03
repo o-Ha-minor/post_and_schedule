@@ -124,9 +124,9 @@ rails s
 | 項目 | 内容 |
 |------|------|
 | 名前 | o-Ha-minor（たか） |
-| 経歴 | 公務員事務職 → ITエンジニア転職を目指して開発中 |
+| 経歴 | 初心者SE🔰 |
 | 保有資格 | 基本情報技術者 / 応用情報技術者 / AWSクラウドプラクティショナー / Python3基礎認定 |
-| 学習中 | Rails / Python / AWS SAA / HTML / Photoshop |
+| 学習中 | Java / Rails / Python / AWS SAA / HTML / Photoshop |
 | 趣味 | ギター / 写真 / 自転車 / アニメ |
 | SNS | [GitHub](https://github.com/o-Ha-minor) |
 
